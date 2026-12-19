@@ -1,8 +1,8 @@
-"""Group-chat reply entry, final set v3: next message costs five dollars."""
+"""Group-chat reply entry, final set v4: screenshot evidence for Mom."""
 
 import os
 
-ENTRY = "Next message costs five dollars to the group dinner fund. The floor is yours."
+ENTRY = "Screenshot taken. This thread is evidence now, and Mom gets the unedited version at Sunday dinner."
 
 
 def main():
