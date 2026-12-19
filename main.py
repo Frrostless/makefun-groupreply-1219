@@ -1,8 +1,8 @@
-"""Group-chat reply entry, final set v1: mock-official adjournment."""
+"""Group-chat reply entry, final set v2: mom learns to scroll."""
 
 import os
 
-ENTRY = "By order of this chat, the argument is adjourned and snacks are now in session."
+ENTRY = "Careful. Mom just learned how to scroll up."
 
 
 def main():
