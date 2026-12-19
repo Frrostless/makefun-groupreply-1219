@@ -1,8 +1,8 @@
-"""Group-chat reply entry, final set v4: screenshot evidence for Mom."""
+"""Group-chat reply entry, final set v5 champion: next typist hosts Christmas."""
 
 import os
 
-ENTRY = "Screenshot taken. This thread is evidence now, and Mom gets the unedited version at Sunday dinner."
+ENTRY = "New rule: whoever types next hosts Christmas and pays for everyone's flights. Choose wisely."
 
 
 def main():
